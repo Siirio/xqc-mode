@@ -1,15 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Verdana,Arial,sans-serif">
-<style>.k{animation:k 4s ease-in-out infinite}@keyframes k{50%{transform:translateY(-6px)}}</style>
-<rect width="1000" height="560" rx="26" fill="#0b0120"/>
-<g font-weight="800">
-<g class="k"><rect x="24" y="24" width="180" height="240" rx="20" fill="#12002b" stroke="#00e5ff" stroke-width="3"/><circle cx="114" cy="84" r="30" fill="none" stroke="#00e5ff" stroke-width="6"/><path d="M98 84l12 12 20-26" fill="none" stroke="#00e5ff" stroke-width="6"/><text x="114" y="150" fill="#fff" font-size="17" text-anchor="middle">LOCK</text><text x="114" y="172" fill="#fff" font-size="17" text-anchor="middle">THE LOOP</text><text x="114" y="206" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">one action first</text></g>
-<g class="k" style="animation-delay:.3s"><rect x="212" y="24" width="180" height="240" rx="20" fill="#12002b" stroke="#7cff6b" stroke-width="3"/><path d="M180 0" /><rect x="282" y="56" width="64" height="56" rx="8" fill="none" stroke="#7cff6b" stroke-width="6"/><path d="M294 56v18h40V56" fill="none" stroke="#7cff6b" stroke-width="6"/><text x="302" y="150" fill="#fff" font-size="17" text-anchor="middle">CHECKPOINT</text><text x="302" y="206" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">undo anything</text></g>
-<g class="k" style="animation-delay:.6s"><rect x="400" y="24" width="180" height="240" rx="20" fill="#12002b" stroke="#ffe14d" stroke-width="3"/><path d="M490 52l12 30 32 4-24 22 8 32-28-18-28 18 8-32-24-22 32-4z" fill="#ffe14d"/><text x="490" y="150" fill="#fff" font-size="17" text-anchor="middle">AIM</text><text x="490" y="172" fill="#fff" font-size="17" text-anchor="middle">ABSURD</text><text x="490" y="206" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">10x not +10%</text></g>
-<g class="k" style="animation-delay:.9s"><rect x="588" y="24" width="180" height="240" rx="20" fill="#12002b" stroke="#ff2e93" stroke-width="3"/><path d="M630 60h96v56h-60l-20 20v-20h-16z" fill="none" stroke="#ff2e93" stroke-width="6" stroke-linejoin="round"/><text x="678" y="150" fill="#fff" font-size="17" text-anchor="middle">DECODE</text><text x="678" y="172" fill="#fff" font-size="17" text-anchor="middle">MY RAMBLE</text><text x="678" y="206" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">slang to spec</text></g>
-<g class="k" style="animation-delay:1.2s"><rect x="776" y="24" width="200" height="240" rx="20" fill="#12002b" stroke="#b388ff" stroke-width="3"/><rect x="826" y="58" width="100" height="62" rx="8" fill="none" stroke="#b388ff" stroke-width="6"/><path d="M866 76l28 15-28 15z" fill="#b388ff"/><text x="876" y="150" fill="#fff" font-size="17" text-anchor="middle">WATCH</text><text x="876" y="172" fill="#fff" font-size="17" text-anchor="middle">MY CLIP</text><text x="876" y="206" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">show, don't type</text></g>
-<g class="k" style="animation-delay:1.5s"><rect x="24" y="288" width="180" height="240" rx="20" fill="#12002b" stroke="#ff8a3d" stroke-width="3"/><path d="M114 312l-34 62h26l-10 44 40-64h-26z" fill="#ff8a3d"/><text x="114" y="466" fill="#fff" font-size="17" text-anchor="middle">BLUNT</text><text x="114" y="488" fill="#fff" font-size="17" text-anchor="middle">FEEDBACK</text><text x="114" y="516" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">"trash" = new idea</text></g>
-<g class="k" style="animation-delay:1.8s"><rect x="212" y="288" width="180" height="240" rx="20" fill="#12002b" stroke="#00e5ff" stroke-width="3"/><circle cx="302" cy="354" r="30" fill="none" stroke="#00e5ff" stroke-width="6"/><path d="M330 382l22 22" stroke="#00e5ff" stroke-width="8" stroke-linecap="round"/><text x="302" y="466" fill="#fff" font-size="17" text-anchor="middle">SELF-TEST</text><text x="302" y="516" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">proof or it didn't run</text></g>
-<g class="k" style="animation-delay:2.1s"><rect x="400" y="288" width="180" height="240" rx="20" fill="#12002b" stroke="#7cff6b" stroke-width="3"/><path d="M450 350h80m-20-20l20 20-20 20" fill="none" stroke="#7cff6b" stroke-width="7" stroke-linecap="round"/><text x="490" y="466" fill="#fff" font-size="17" text-anchor="middle">RELAY NOTE</text><text x="490" y="516" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">fresh chat, same brain</text></g>
-<g class="k" style="animation-delay:2.4s"><rect x="588" y="288" width="180" height="240" rx="20" fill="#12002b" stroke="#ffe14d" stroke-width="3"/><g fill="#ffe14d"><circle cx="650" cy="340" r="12"/><circle cx="678" cy="326" r="12"/><circle cx="706" cy="340" r="12"/><circle cx="664" cy="366" r="12"/><circle cx="692" cy="366" r="12"/></g><text x="678" y="466" fill="#fff" font-size="17" text-anchor="middle">BOUNDED</text><text x="678" y="488" fill="#fff" font-size="17" text-anchor="middle">SWARM</text><text x="678" y="516" fill="#a78bfa" font-size="12" text-anchor="middle" font-weight="400">2-4 agents, capped</text></g>
-<g class="k" style="animation-delay:2.7s"><rect x="776" y="288" width="200" height="240" rx="20" fill="url(#hg)" stroke="#fff" stroke-width="3"/><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#6a0f4f"/></linearGradient></defs><text x="876" y="380" fill="#fff" font-size="30" text-anchor="middle">xQc</text><text x="876" y="416" fill="#fff" font-size="30" text-anchor="middle">MODE</text><text x="876" y="470" fill="#ffe14d" font-size="13" text-anchor="middle">runs them all</text></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" font-family="Verdana,Arial,sans-serif" text-anchor="middle">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0a3c"/><stop offset="1" stop-color="#0b0120"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e93"/><stop offset="1" stop-color="#5a0f6e"/></linearGradient></defs>
+<style>.spin{animation:sp 6s linear infinite}.spin2{animation:sp 8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.pulse{animation:pu 2.4s ease-in-out infinite}@keyframes pu{50%{transform:scale(1.1)}}
+.shake{animation:sh 1.2s ease-in-out infinite}@keyframes sh{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.nudge{animation:nu 1.4s ease-in-out infinite}@keyframes nu{50%{transform:translateX(5px)}}
+.gl{animation:gl 3s ease-in-out infinite}@keyframes gl{50%{stroke-opacity:.45}}
+.spin,.spin2,.pulse,.shake,.nudge{transform-box:view-box;transform-origin:0 0}</style>
+<rect width="1000" height="540" rx="26" fill="#07000f"/>
+<g><rect x="20" y="24" width="182" height="240" rx="20" fill="url(#bg)" stroke="#00e5ff" stroke-width="3" class="gl" style="animation-delay:0.0s"/>
+<ellipse cx="111.0" cy="112" rx="62" ry="50" fill="#00e5ff" opacity=".13"/>
+<circle cx="46" cy="50" r="13" fill="#00e5ff"/><text x="46" y="55" font-size="14" font-weight="900" fill="#0b0120">1</text>
+<g transform="translate(111.0 116)"><g class="spin"><path d="M-26 -6A27 27 0 1 1 -10 24" fill="none" stroke="#00e5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-36 -14l10 10 10-12z" fill="#00e5ff"/></g><circle r="7" fill="#00e5ff"/></g>
+<text x="111.0" y="184" font-size="17" font-weight="900" fill="#fff">LOCK</text><text x="111.0" y="206" font-size="17" font-weight="900" fill="#fff">THE LOOP</text>
+<text x="111.0" y="240" font-size="12" fill="#c4b5fd">one action first</text></g>
+<g><rect x="214" y="24" width="182" height="240" rx="20" fill="url(#bg)" stroke="#7cff6b" stroke-width="3" class="gl" style="animation-delay:0.3s"/>
+<ellipse cx="305.0" cy="112" rx="62" ry="50" fill="#7cff6b" opacity=".13"/>
+<circle cx="240" cy="50" r="13" fill="#7cff6b"/><text x="240" y="55" font-size="14" font-weight="900" fill="#0b0120">2</text>
+<g transform="translate(305.0 116)"><g class="pulse"><path d="M-30 -30h48l12 12v48h-60z" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-16" y="-30" width="26" height="18" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-16" y="6" width="32" height="24" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="305.0" y="184" font-size="17" font-weight="900" fill="#fff">CHECK</text><text x="305.0" y="206" font-size="17" font-weight="900" fill="#fff">POINT</text>
+<text x="305.0" y="240" font-size="12" fill="#c4b5fd">undo anything</text></g>
+<g><rect x="408" y="24" width="182" height="240" rx="20" fill="url(#bg)" stroke="#ffe14d" stroke-width="3" class="gl" style="animation-delay:0.6s"/>
+<ellipse cx="499.0" cy="112" rx="62" ry="50" fill="#ffe14d" opacity=".13"/>
+<circle cx="434" cy="50" r="13" fill="#ffe14d"/><text x="434" y="55" font-size="14" font-weight="900" fill="#0b0120">3</text>
+<g transform="translate(499.0 116)"><g class="pulse"><circle r="32" fill="none" stroke="#ffe14d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle r="19" fill="none" stroke="#ffe14d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle r="6" fill="#ffe14d"/><path d="M0 -42v14M0 28v14M-42 0h14M28 0h14" fill="none" stroke="#ffe14d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="499.0" y="184" font-size="17" font-weight="900" fill="#fff">AIM</text><text x="499.0" y="206" font-size="17" font-weight="900" fill="#fff">ABSURD</text>
+<text x="499.0" y="240" font-size="12" fill="#c4b5fd">10x, not +10%</text></g>
+<g><rect x="602" y="24" width="182" height="240" rx="20" fill="url(#bg)" stroke="#ff2e93" stroke-width="3" class="gl" style="animation-delay:0.9s"/>
+<ellipse cx="693.0" cy="112" rx="62" ry="50" fill="#ff2e93" opacity=".13"/>
+<circle cx="628" cy="50" r="13" fill="#ff2e93"/><text x="628" y="55" font-size="14" font-weight="900" fill="#0b0120">4</text>
+<g transform="translate(693.0 116)"><g class="pulse"><path d="M-34 -28h68a6 6 0 0 1 6 6v36a6 6 0 0 1-6 6h-34l-16 14v-14h-18a6 6 0 0 1-6-6v-36a6 6 0 0 1 6-6z" fill="none" stroke="#ff2e93" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -12l-10 10 10 10M12 -12l10 10-10 10" fill="none" stroke="#ff2e93" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="693.0" y="184" font-size="17" font-weight="900" fill="#fff">DECODE</text><text x="693.0" y="206" font-size="17" font-weight="900" fill="#fff">MY RAMBLE</text>
+<text x="693.0" y="240" font-size="12" fill="#c4b5fd">slang to spec</text></g>
+<g><rect x="796" y="24" width="182" height="240" rx="20" fill="url(#bg)" stroke="#b388ff" stroke-width="3" class="gl" style="animation-delay:1.2s"/>
+<ellipse cx="887.0" cy="112" rx="62" ry="50" fill="#b388ff" opacity=".13"/>
+<circle cx="822" cy="50" r="13" fill="#b388ff"/><text x="822" y="55" font-size="14" font-weight="900" fill="#0b0120">5</text>
+<g transform="translate(887.0 116)"><g class="pulse"><rect x="-38" y="-28" width="76" height="56" rx="10" fill="none" stroke="#b388ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-10 -14l24 14-24 14z" fill="#b388ff"/></g></g>
+<text x="887.0" y="184" font-size="17" font-weight="900" fill="#fff">WATCH</text><text x="887.0" y="206" font-size="17" font-weight="900" fill="#fff">MY CLIP</text>
+<text x="887.0" y="240" font-size="12" fill="#c4b5fd">show, don't type</text></g>
+<g><rect x="20" y="276" width="182" height="240" rx="20" fill="url(#bg)" stroke="#ff8a3d" stroke-width="3" class="gl" style="animation-delay:1.5s"/>
+<ellipse cx="111.0" cy="364" rx="62" ry="50" fill="#ff8a3d" opacity=".13"/>
+<circle cx="46" cy="302" r="13" fill="#ff8a3d"/><text x="46" y="307" font-size="14" font-weight="900" fill="#0b0120">6</text>
+<g transform="translate(111.0 368)"><g class="shake"><path d="M8 -38l-28 42h20l-8 34 30-46h-20z" fill="#ff8a3d" stroke="#ff8a3d" stroke-width="3" stroke-linejoin="round"/></g></g>
+<text x="111.0" y="436" font-size="17" font-weight="900" fill="#fff">BLUNT</text><text x="111.0" y="458" font-size="17" font-weight="900" fill="#fff">FEEDBACK</text>
+<text x="111.0" y="492" font-size="12" fill="#c4b5fd">&quot;trash&quot; = new idea</text></g>
+<g><rect x="214" y="276" width="182" height="240" rx="20" fill="url(#bg)" stroke="#00e5ff" stroke-width="3" class="gl" style="animation-delay:1.8s"/>
+<ellipse cx="305.0" cy="364" rx="62" ry="50" fill="#00e5ff" opacity=".13"/>
+<circle cx="240" cy="302" r="13" fill="#00e5ff"/><text x="240" y="307" font-size="14" font-weight="900" fill="#0b0120">7</text>
+<g transform="translate(305.0 368)"><g class="pulse"><circle cx="-6" cy="-6" r="26" fill="none" stroke="#00e5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-16 -6l8 9 14-16" fill="none" stroke="#00e5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 14l22 22" fill="none" stroke="#00e5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/></g></g>
+<text x="305.0" y="436" font-size="17" font-weight="900" fill="#fff">SELF</text><text x="305.0" y="458" font-size="17" font-weight="900" fill="#fff">TEST</text>
+<text x="305.0" y="492" font-size="12" fill="#c4b5fd">proof or it didn't run</text></g>
+<g><rect x="408" y="276" width="182" height="240" rx="20" fill="url(#bg)" stroke="#7cff6b" stroke-width="3" class="gl" style="animation-delay:2.1s"/>
+<ellipse cx="499.0" cy="364" rx="62" ry="50" fill="#7cff6b" opacity=".13"/>
+<circle cx="434" cy="302" r="13" fill="#7cff6b"/><text x="434" y="307" font-size="14" font-weight="900" fill="#0b0120">8</text>
+<g transform="translate(499.0 368)"><g><circle cx="-30" r="12" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" r="12" fill="#7cff6b"/><path d="M-14 0h16m-8-8l8 8-8 8" fill="none" stroke="#7cff6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="nudge"/></g></g>
+<text x="499.0" y="436" font-size="17" font-weight="900" fill="#fff">RELAY</text><text x="499.0" y="458" font-size="17" font-weight="900" fill="#fff">NOTE</text>
+<text x="499.0" y="492" font-size="12" fill="#c4b5fd">fresh chat, same brain</text></g>
+<g><rect x="602" y="276" width="182" height="240" rx="20" fill="url(#bg)" stroke="#ffe14d" stroke-width="3" class="gl" style="animation-delay:2.4s"/>
+<ellipse cx="693.0" cy="364" rx="62" ry="50" fill="#ffe14d" opacity=".13"/>
+<circle cx="628" cy="302" r="13" fill="#ffe14d"/><text x="628" y="307" font-size="14" font-weight="900" fill="#0b0120">9</text>
+<g transform="translate(693.0 368)"><g class="spin2"><circle cx="0" cy="-30" r="8" fill="#ffe14d"/><circle cx="29" cy="-9" r="8" fill="#ffe14d"/><circle cx="18" cy="24" r="8" fill="#ffe14d"/><circle cx="-18" cy="24" r="8" fill="#ffe14d"/><circle cx="-29" cy="-9" r="8" fill="#ffe14d"/></g><circle r="9" fill="#fff"/></g>
+<text x="693.0" y="436" font-size="17" font-weight="900" fill="#fff">BOUNDED</text><text x="693.0" y="458" font-size="17" font-weight="900" fill="#fff">SWARM</text>
+<text x="693.0" y="492" font-size="12" fill="#c4b5fd">2-4 agents, capped</text></g>
+<g><rect x="796" y="276" width="182" height="240" rx="20" fill="url(#hero)" stroke="#fff" stroke-width="3" class="gl" style="animation-delay:2.7s"/>
+<ellipse cx="887.0" cy="364" rx="62" ry="50" fill="#ff2e93" opacity=".13"/>
+<circle cx="822" cy="302" r="13" fill="#ff2e93"/><text x="822" y="307" font-size="14" font-weight="900" fill="#0b0120">0</text>
+<g transform="translate(887.0 368)"><g class="pulse"><path d="M-30 6v-8a30 30 0 0 1 60 0v8" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-38" y="-2" width="14" height="30" rx="6" fill="#fff"/><rect x="24" y="-2" width="14" height="30" rx="6" fill="#fff"/><path d="M-30 28q4 14 30 14" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></g></g>
+<text x="887.0" y="436" font-size="17" font-weight="900" fill="#fff">xQc</text><text x="887.0" y="458" font-size="17" font-weight="900" fill="#fff">MODE</text>
+<text x="887.0" y="492" font-size="12" fill="#ffe14d">runs them all</text></g>
+</svg>
