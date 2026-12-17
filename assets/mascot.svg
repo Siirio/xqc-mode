@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240">
+<style>
+.b{animation:bob 2.2s ease-in-out infinite;transform-origin:110px 120px}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+.m{animation:talk .35s ease-in-out infinite alternate;transform-origin:110px 168px}
+@keyframes talk{to{transform:scaleY(.45)}}
+.s{animation:tw 1.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.1}}
+.e{animation:bl 4s infinite;transform-origin:110px 118px}
+@keyframes bl{94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+</style>
+<ellipse cx="110" cy="228" rx="55" ry="8" fill="#000" opacity=".3"/>
+<g class="b">
+<path d="M28 120a82 82 0 0 1 164 0" fill="none" stroke="#1b1033" stroke-width="12" stroke-linecap="round"/>
+<path d="M28 120a82 82 0 0 1 164 0" fill="none" stroke="#ff2e93" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="130" r="72" fill="#ffd2a6" stroke="#1b1033" stroke-width="6"/>
+<path d="M40 112q70-95 140 0q-25-38-70-38t-70 38z" fill="#5a3216" stroke="#1b1033" stroke-width="5"/>
+<rect x="18" y="108" width="28" height="58" rx="13" fill="#1b1033"/><rect x="174" y="108" width="28" height="58" rx="13" fill="#1b1033"/>
+<rect x="24" y="116" width="16" height="42" rx="8" fill="#00e5ff"/><rect x="180" y="116" width="16" height="42" rx="8" fill="#00e5ff"/>
+<path d="M190 160q18 14 -2 40" fill="none" stroke="#1b1033" stroke-width="5"/><circle cx="186" cy="204" r="8" fill="#ff2e93" stroke="#1b1033" stroke-width="3"/>
+<g class="e"><circle cx="82" cy="124" r="14" fill="#fff" stroke="#1b1033" stroke-width="4"/><circle cx="138" cy="124" r="14" fill="#fff" stroke="#1b1033" stroke-width="4"/>
+<circle cx="86" cy="126" r="6" fill="#1b1033"/><circle cx="142" cy="126" r="6" fill="#1b1033"/><circle cx="88" cy="123" r="2" fill="#fff"/><circle cx="144" cy="123" r="2" fill="#fff"/></g>
+<path d="M66 100l30 8M154 100l-30 8" stroke="#1b1033" stroke-width="6" stroke-linecap="round"/>
+<g class="m"><path d="M80 162q30 36 60 0q-30 8-60 0z" fill="#7a0f33" stroke="#1b1033" stroke-width="5"/><path d="M88 164q22 6 44 0v6q-22 6-44 0z" fill="#fff"/></g>
+</g>
+<g fill="#ffe14d"><path class="s" d="M20 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path class="s" style="animation-delay:.5s" d="M190 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path class="s" style="animation-delay:.9s" d="M200 190l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+</svg>

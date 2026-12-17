@@ -1,20 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Verdana,Arial,sans-serif">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
-<rect width="900" height="260" rx="20" fill="url(#g)"/>
-<g opacity=".15" fill="#fff"><circle cx="80" cy="40" r="60"/><circle cx="820" cy="220" r="90"/><circle cx="700" cy="30" r="30"/></g>
-<!-- mascot -->
-<g transform="translate(70,40)">
-<path d="M10 100 a70 70 0 0 1 140 0" fill="none" stroke="#111" stroke-width="10"/>
-<circle cx="80" cy="115" r="62" fill="#ffd9b0" stroke="#111" stroke-width="5"/>
-<path d="M22 100 q58 -70 116 0 q-20 -30 -58 -30 q-38 0 -58 30z" fill="#6b3f1d"/>
-<rect x="2" y="95" width="22" height="48" rx="10" fill="#111"/><rect x="136" y="95" width="22" height="48" rx="10" fill="#111"/>
-<circle cx="58" cy="112" r="9" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="102" cy="112" r="9" fill="#fff" stroke="#111" stroke-width="3"/>
-<circle cx="60" cy="113" r="4" fill="#111"/><circle cx="104" cy="113" r="4" fill="#111"/>
-<path d="M50 145 q30 28 60 0 q-30 10 -60 0z" fill="#fff" stroke="#111" stroke-width="4"/>
-<path d="M136 130 q30 10 40 40" stroke="#111" stroke-width="6" fill="none"/><circle cx="176" cy="172" r="8" fill="#111"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" font-family="Verdana,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12002b"/><stop offset=".5" stop-color="#3b0a63"/><stop offset="1" stop-color="#6a0f4f"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"><animate attributeName="stop-color" values="#00e5ff;#ff2e93;#ffe14d;#00e5ff" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ff2e93"><animate attributeName="stop-color" values="#ff2e93;#ffe14d;#00e5ff;#ff2e93" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="r"><rect width="1000" height="340" rx="28"/></clipPath>
+</defs>
+<style>
+.f{animation:fl 6s ease-in-out infinite}.f2{animation:fl 8s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translate(30px,-24px)}}
+.gl{animation:gl 3s steps(1) infinite}
+@keyframes gl{0%,90%{transform:translate(0)}92%{transform:translate(-5px,2px)}94%{transform:translate(6px,-2px)}96%{transform:translate(-3px,0)}}
+.tick{animation:tk 18s linear infinite}
+@keyframes tk{to{transform:translateX(-900px)}}
+.pu{animation:pu 2s ease-in-out infinite}@keyframes pu{50%{opacity:.4}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1000" height="340" fill="url(#bg)"/><rect width="1000" height="340" fill="url(#grid)"/>
+<circle class="f" cx="120" cy="60" r="110" fill="#ff2e93" opacity=".25" filter="url(#glow)"/>
+<circle class="f2" cx="900" cy="280" r="130" fill="#00e5ff" opacity=".22" filter="url(#glow)"/>
+<circle class="f" cx="620" cy="30" r="60" fill="#ffe14d" opacity=".18" filter="url(#glow)"/>
+<g transform="translate(40,50) scale(.95)">
+<style>
+.b{animation:bob 2.2s ease-in-out infinite;transform-origin:110px 120px}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+.m{animation:talk .35s ease-in-out infinite alternate;transform-origin:110px 168px}
+@keyframes talk{to{transform:scaleY(.45)}}
+.s{animation:tw 1.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.1}}
+.e{animation:bl 4s infinite;transform-origin:110px 118px}
+@keyframes bl{94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+</style>
+<ellipse cx="110" cy="228" rx="55" ry="8" fill="#000" opacity=".3"/>
+<g class="b">
+<path d="M28 120a82 82 0 0 1 164 0" fill="none" stroke="#1b1033" stroke-width="12" stroke-linecap="round"/>
+<path d="M28 120a82 82 0 0 1 164 0" fill="none" stroke="#ff2e93" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="130" r="72" fill="#ffd2a6" stroke="#1b1033" stroke-width="6"/>
+<path d="M40 112q70-95 140 0q-25-38-70-38t-70 38z" fill="#5a3216" stroke="#1b1033" stroke-width="5"/>
+<rect x="18" y="108" width="28" height="58" rx="13" fill="#1b1033"/><rect x="174" y="108" width="28" height="58" rx="13" fill="#1b1033"/>
+<rect x="24" y="116" width="16" height="42" rx="8" fill="#00e5ff"/><rect x="180" y="116" width="16" height="42" rx="8" fill="#00e5ff"/>
+<path d="M190 160q18 14 -2 40" fill="none" stroke="#1b1033" stroke-width="5"/><circle cx="186" cy="204" r="8" fill="#ff2e93" stroke="#1b1033" stroke-width="3"/>
+<g class="e"><circle cx="82" cy="124" r="14" fill="#fff" stroke="#1b1033" stroke-width="4"/><circle cx="138" cy="124" r="14" fill="#fff" stroke="#1b1033" stroke-width="4"/>
+<circle cx="86" cy="126" r="6" fill="#1b1033"/><circle cx="142" cy="126" r="6" fill="#1b1033"/><circle cx="88" cy="123" r="2" fill="#fff"/><circle cx="144" cy="123" r="2" fill="#fff"/></g>
+<path d="M66 100l30 8M154 100l-30 8" stroke="#1b1033" stroke-width="6" stroke-linecap="round"/>
+<g class="m"><path d="M80 162q30 36 60 0q-30 8-60 0z" fill="#7a0f33" stroke="#1b1033" stroke-width="5"/><path d="M88 164q22 6 44 0v6q-22 6-44 0z" fill="#fff"/></g>
 </g>
-<text x="270" y="110" font-size="58" font-weight="900" fill="#fff">xQc MODE</text>
-<text x="272" y="150" font-size="22" fill="#fff">Ramble it. Decode it. Test it.</text>
-<text x="272" y="190" font-size="16" fill="#ffe4f1">10 portable skills to build with any AI - even if you never coded</text>
-<text x="272" y="225" font-size="13" fill="#ffe4f1" opacity=".85">Fan-made. Original art. Not affiliated with xQc.</text>
+<g fill="#ffe14d"><path class="s" d="M20 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path class="s" style="animation-delay:.5s" d="M190 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path class="s" style="animation-delay:.9s" d="M200 190l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+</g>
+<g class="gl">
+<text x="288" y="168" font-size="92" font-weight="900" fill="#00e5ff" opacity=".7" letter-spacing="2">xQc MODE</text>
+<text x="294" y="166" font-size="92" font-weight="900" fill="#ff2e93" opacity=".7" letter-spacing="2">xQc MODE</text>
+<text x="291" y="167" font-size="92" font-weight="900" fill="url(#tx)" letter-spacing="2" filter="url(#glow)">xQc MODE</text>
+</g>
+<text x="292" y="212" font-size="26" fill="#fff" font-weight="700">Ramble it. Decode it. Test it. <tspan fill="#ffe14d">Ship it.</tspan></text>
+<text x="292" y="246" font-size="16" fill="#e9d5ff">10 skills that let any AI build for people who never coded</text>
+<rect x="292" y="262" width="150" height="34" rx="17" fill="#ff2e93"/><text x="367" y="285" font-size="15" fill="#fff" font-weight="800" text-anchor="middle" class="pu">WORKS WITH ANY AI</text>
+<rect x="454" y="262" width="110" height="34" rx="17" fill="none" stroke="#00e5ff" stroke-width="2"/><text x="509" y="285" font-size="15" fill="#00e5ff" font-weight="800" text-anchor="middle">MIT FREE</text>
+<rect x="0" y="308" width="1000" height="32" fill="#000" opacity=".45"/>
+<g class="tick" font-size="14" fill="#ffe14d" font-weight="700"><text x="20" y="329">★ LOCK THE LOOP ★ CHECKPOINT ★ AIM ABSURD ★ DECODE MY RAMBLE ★ WATCH MY CLIP ★ BLUNT FEEDBACK ★ SELF-TEST ★ RELAY NOTE ★ BOUNDED SWARM ★ LOCK THE LOOP ★ CHECKPOINT ★ AIM ABSURD ★ DECODE MY RAMBLE ★ WATCH MY CLIP ★ BLUNT FEEDBACK ★ SELF-TEST ★ RELAY NOTE ★ BOUNDED SWARM ★</text></g>
+</g>
+<rect x="2" y="2" width="996" height="336" rx="27" fill="none" stroke="url(#tx)" stroke-width="3"/>
 </svg>
