@@ -192,8 +192,8 @@ const scrTex = ctex(512, 320, (c, W, H, t) => {
     c.restore();
     const j = () => (Math.random() - .5) * 8;
     c.font = `54px ${FONT}`; c.textAlign = 'center';
-    c.fillStyle = '#ff2e93'; c.fillText('JUMBO MAMBO', W / 2 - 7 + j(), H / 2 + 6); c.fillStyle = '#00e5ff'; c.fillText('JUMBO MAMBO', W / 2 + 7 + j(), H / 2 + 6);
-    c.fillStyle = '#fff'; c.fillText('JUMBO MAMBO', W / 2 + j() / 2, H / 2 + 6);
+    c.fillStyle = '#ff2e93'; c.fillText('MEGA COOK', W / 2 - 7 + j(), H / 2 + 6); c.fillStyle = '#00e5ff'; c.fillText('MEGA COOK', W / 2 + 7 + j(), H / 2 + 6);
+    c.fillStyle = '#fff'; c.fillText('MEGA COOK', W / 2 + j() / 2, H / 2 + 6);
     c.font = `bold 16px ${MONO}`; c.fillStyle = '#ffe14d'; c.fillText('.EXE NOT RESPONDING', W / 2 + j(), H / 2 + 40);
     c.fillStyle = 'rgba(255,255,255,.2)'; c.fillRect(0, 60 + ((t * 300) % 240), W, 14);
     c.globalAlpha = 1;
@@ -307,7 +307,7 @@ const words = WORDS.map(([s, col], i) => {
   sp.renderOrder = 10; scene.add(sp); return { sp, i, a0: i / WORDS.length * Math.PI * 2, dl: (i % 8) * .14 };
 });
 // speech bubble
-const BUB = [[.5, 3.6, ["ok chat, the plan is easy,", "grab loot, run, extract."], '#ffffff', '#12002b'], [4.0, 5.5, ["NO WAIT. loot IS the map", "the map is the JUICE!!"], '#7cff6b', '#12002b'], [5.6, 6.95, ["JUMBO MAMBO JUMBO", "MAMBO JUMBO MAMBOOO"], '#ffe14d', '#c4003a']];
+const BUB = [[.5, 3.6, ["ok chat, the plan is easy,", "grab loot, run, extract."], '#ffffff', '#12002b'], [4.0, 5.5, ["NO WAIT. loot IS the map", "the map is the JUICE!!"], '#7cff6b', '#12002b'], [5.6, 6.95, ["MEGA COOK JUMBO", "MAMBO MEGA COOKOO"], '#ffe14d', '#c4003a']];
 let bubIdx = -1, bubT = 0;
 const bubTex = ctex(640, 300, () => { });
 function drawBubble(b, t0, t) {
@@ -327,7 +327,7 @@ const titleTex = ctex(1024, 256, () => { });
 const title = new THREE.Sprite(new THREE.SpriteMaterial({ map: titleTex.tex, transparent: true, depthTest: false, opacity: 0, fog: false }));
 title.position.set(.4, 4.75, 1.5); title.scale.set(7.6, 1.9, 1); title.renderOrder = 12; scene.add(title);
 function drawTitle(t) {
-  const c = titleTex.x, W = 1024, H = 256; c.clearRect(0, 0, W, H); const s = 'JUMBO MAMBO', step = 78, x0 = W / 2 - (s.length - 1) * step / 2;
+  const c = titleTex.x, W = 1024, H = 256; c.clearRect(0, 0, W, H); const s = 'MEGA COOK', step = 78, x0 = W / 2 - (s.length - 1) * step / 2;
   [['#ff2e93', -7], ['#00e5ff', 7], ['#ffffff', 0]].forEach(([col, dx]) => { [...s].forEach((ch2, i) => { if (ch2 === ' ') return; const y = H / 2 + Math.sin(t * 12 + i * .6) * 16; c.font = `120px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; if (col === '#ffffff') { c.lineWidth = 12; c.strokeStyle = '#12002b'; c.strokeText(ch2, x0 + i * step, y); } c.fillStyle = col; c.fillText(ch2, x0 + i * step + dx, y); }); });
   titleTex.tex.needsUpdate = true;
 }
