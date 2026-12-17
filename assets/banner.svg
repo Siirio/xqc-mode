@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Verdana,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+<rect width="900" height="260" rx="20" fill="url(#g)"/>
+<g opacity=".15" fill="#fff"><circle cx="80" cy="40" r="60"/><circle cx="820" cy="220" r="90"/><circle cx="700" cy="30" r="30"/></g>
+<!-- mascot -->
+<g transform="translate(70,40)">
+<path d="M10 100 a70 70 0 0 1 140 0" fill="none" stroke="#111" stroke-width="10"/>
+<circle cx="80" cy="115" r="62" fill="#ffd9b0" stroke="#111" stroke-width="5"/>
+<path d="M22 100 q58 -70 116 0 q-20 -30 -58 -30 q-38 0 -58 30z" fill="#6b3f1d"/>
+<rect x="2" y="95" width="22" height="48" rx="10" fill="#111"/><rect x="136" y="95" width="22" height="48" rx="10" fill="#111"/>
+<circle cx="58" cy="112" r="9" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="102" cy="112" r="9" fill="#fff" stroke="#111" stroke-width="3"/>
+<circle cx="60" cy="113" r="4" fill="#111"/><circle cx="104" cy="113" r="4" fill="#111"/>
+<path d="M50 145 q30 28 60 0 q-30 10 -60 0z" fill="#fff" stroke="#111" stroke-width="4"/>
+<path d="M136 130 q30 10 40 40" stroke="#111" stroke-width="6" fill="none"/><circle cx="176" cy="172" r="8" fill="#111"/>
+</g>
+<text x="270" y="110" font-size="58" font-weight="900" fill="#fff">xQc MODE</text>
+<text x="272" y="150" font-size="22" fill="#fff">Ramble it. Decode it. Test it.</text>
+<text x="272" y="190" font-size="16" fill="#ffe4f1">10 portable skills to build with any AI - even if you never coded</text>
+<text x="272" y="225" font-size="13" fill="#ffe4f1" opacity=".85">Fan-made. Original art. Not affiliated with xQc.</text>
+</svg>

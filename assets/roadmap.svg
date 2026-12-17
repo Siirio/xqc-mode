@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" font-family="Verdana,Arial,sans-serif" text-anchor="middle">
+<rect width="900" height="220" rx="16" fill="#0f172a"/>
+<path d="M60 110 H840" stroke="#334155" stroke-width="6" stroke-dasharray="4 10"/>
+<g font-size="34">
+<circle cx="100" cy="110" r="42" fill="#f59e0b"/><text x="100" y="123">🍔</text>
+<circle cx="280" cy="110" r="42" fill="#22c55e"/><text x="280" y="123">💾</text>
+<circle cx="460" cy="110" r="42" fill="#ec4899"/><text x="460" y="123">🚀</text>
+<circle cx="640" cy="110" r="42" fill="#38bdf8"/><text x="640" y="123">🧪</text>
+<circle cx="820" cy="110" r="42" fill="#a78bfa"/><text x="820" y="123">🐝</text>
+</g>
+<g fill="#fff" font-size="15" font-weight="700">
+<text x="100" y="180">1 Lock loop</text><text x="280" y="180">2 Checkpoint</text><text x="460" y="180">3 Decode + aim</text><text x="640" y="180">4 Test + relay</text><text x="820" y="180">5 Bounded swarm</text></g>
+<g fill="#94a3b8" font-size="12">
+<text x="100" y="200">one action</text><text x="280" y="200">undo-able</text><text x="460" y="200">slang to spec</text><text x="640" y="200">show proof</text><text x="820" y="200">2-4 agents</text></g>
+<text x="450" y="38" fill="#fff" font-size="20" font-weight="800">THE 5-STEP ROAD</text>
+</svg>
