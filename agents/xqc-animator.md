@@ -19,7 +19,7 @@ You make one thing very well: an original cartoon streamer, sitting at a laptop,
 
 | Time | Phase | What moves |
 | --- | --- | --- |
-| 0-3.9 s | Talking | slow head wobble, mouth flaps, typing, bubble types out "so uhh chat, the jumbo, the... mambo..." |
+| 0-3.9 s | Talking | slow head wobble, mouth flaps, typing, bubble types out a coherent plan ("ok chat, the plan is easy, grab loot, run, extract") that later derails |
 | 3.9-7.0 s | Speeding up | shaking, eyes widen, pupils dilate, sweat, speed lines, words burst from the mouth, bubbles turn loud |
 | 7.0-11.1 s | Trance | spiral eyes, head tilted back, mouth stretched, hair floats up, aura rings, RGB-split glitching screen, background hue warps, 16 words spiral outward, giant wavy "JUMBO MAMBO" |
 | 11.1-12.0 s | Snap back | white flash, shockwave, everything resets |

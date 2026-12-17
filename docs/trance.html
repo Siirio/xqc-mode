@@ -307,7 +307,7 @@ const words = WORDS.map(([s, col], i) => {
   sp.renderOrder = 10; scene.add(sp); return { sp, i, a0: i / WORDS.length * Math.PI * 2, dl: (i % 8) * .14 };
 });
 // speech bubble
-const BUB = [[.5, 3.6, ["so uhh chat, the jumbo,", "the... mambo... it's cooking"], '#ffffff', '#12002b'], [4.0, 5.5, ["SWARM IT!! SWARM IT!!", "mega cook the juice"], '#7cff6b', '#12002b'], [5.6, 6.95, ["JUMBO MAMBO JUMBO", "MAMBO JUMBO MAMBOOO"], '#ffe14d', '#c4003a']];
+const BUB = [[.5, 3.6, ["ok chat, the plan is easy,", "grab loot, run, extract."], '#ffffff', '#12002b'], [4.0, 5.5, ["NO WAIT. loot IS the map", "the map is the JUICE!!"], '#7cff6b', '#12002b'], [5.6, 6.95, ["JUMBO MAMBO JUMBO", "MAMBO JUMBO MAMBOOO"], '#ffe14d', '#c4003a']];
 let bubIdx = -1, bubT = 0;
 const bubTex = ctex(640, 300, () => { });
 function drawBubble(b, t0, t) {
@@ -334,7 +334,7 @@ function drawTitle(t) {
 
 /* ---------- HUD ---------- */
 const capEl = document.getElementById('cap'), flashEl = document.getElementById('flash');
-const CAPS = [[0, 3.8, '[00:02] "so chat, basically, the jumbo... the mambo..."'], [3.8, 7, '[00:05] "JUMBO MAMBO JUMBO MAMBO - SWARM IT - MEGA COOK"'], [7, 11.1, '[ T R A N C E ]  mambo mambo mambo mambo mambo mambo'], [11.1, 14, '... wait. what was I saying? chat: ???']];
+const CAPS = [[0, 3.8, '[00:02] "ok chat, the plan is easy: grab loot, run, extract"'], [3.8, 7, '[00:05] "NO WAIT. the loot IS the map. the map is the JUICE"'], [7, 11.1, '[ T R A N C E ]  juice=loot=map=jumbo=mambo=juice=loot=map...'], [11.1, 14, '... wait. what was I saying? chat: "the MAP, bro"']];
 let mx = 0, my = 0; addEventListener('mousemove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); });
 
