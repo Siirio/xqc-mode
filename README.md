@@ -48,7 +48,7 @@ You think out loud, change your mind mid-sentence, and react with "mid" or "tras
 2. Say **`xqc mode: I want ...`** and ramble.
 3. Approve the decoded spec. Say **go**.
 
-No skill folders in your tool? Paste [prompts/paste-anywhere.md](prompts/paste-anywhere.md). Works in Claude, ChatGPT, Gemini, Cursor, Copilot, Codex, anything.
+No skill folders in your tool? Paste [prompts/paste-anywhere.md](prompts/paste-anywhere.md) (the full xQc Mode v2 prompt: reading loud rambles, spec first, departments, swarm cost warning, firing failing workers). Works in Claude, ChatGPT, Gemini, Cursor, Copilot, Codex, anything.
 
 <p align="center"><img src="assets/mascot.svg" width="160" alt="mascot"/></p>
-<p align="center"><sub>Fan-made. Original text and drawings. Not affiliated with or endorsed by anyone. MIT.</sub></p>
+<p align="center"><sub>Fan-made, original text and drawings, not affiliated with or endorsed by anyone. MIT. Workflow ideas based on public reporting: <a href="https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead">Decrypt</a>, <a href="https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/">Dexerto</a>, <a href="https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer/">MindStudio</a>.</sub></p>
