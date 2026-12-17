@@ -1,4 +1,7 @@
-<p align="center"><img src="assets/banner.svg" alt="xQc Mode" width="100%"/></p>
+<p align="center"><img src="assets/xqc-trance.svg" width="100%" alt="animated trance scene"/></p>
+
+<p align="center"><b>3D version (Three.js):</b> open <a href="docs/trance.html"><code>docs/trance.html</code></a> in a browser (or GitHub Pages) and move the mouse to look around. Built by the reusable <a href="agents/xqc-animator.md">xqc-animator agent</a>.</p>
+
 
 <p align="center">
 <img alt="license" src="https://img.shields.io/badge/LICENSE-MIT-ff2e93?style=for-the-badge&labelColor=12002b"/>
@@ -50,13 +53,8 @@ You think out loud, change your mind mid-sentence, and react with "mid" or "tras
 
 No skill folders in your tool? Paste [prompts/paste-anywhere.md](prompts/paste-anywhere.md) (the full xQc Mode v2 prompt: reading loud rambles, spec first, departments, swarm cost warning, firing failing workers). Works in Claude, ChatGPT, Gemini, Cursor, Copilot, Codex, anything.
 
-## 🌀 The Trance
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-He sits at the laptop, talks "jumbo mambo", speeds up, shakes, and slides into a full trance: spiral eyes, floating hair, glitching screen, words spiraling everywhere. Then a flash, and he asks what he was saying.
+<p align="center"><img src="assets/banner.svg" alt="xQc Mode" width="100%"/></p>
 
-<p align="center"><img src="assets/xqc-trance.svg" width="100%" alt="animated trance scene"/></p>
-
-<p align="center"><b>3D version (Three.js):</b> open <a href="docs/trance.html"><code>docs/trance.html</code></a> in a browser (or GitHub Pages) and move the mouse to look around. Built by the reusable <a href="agents/xqc-animator.md">xqc-animator agent</a>.</p>
-
-<p align="center"><img src="assets/mascot.svg" width="160" alt="mascot"/></p>
 <p align="center"><sub>Fan-made, original text and drawings, not affiliated with or endorsed by anyone. MIT. Workflow ideas based on public reporting: <a href="https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead">Decrypt</a>, <a href="https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/">Dexerto</a>, <a href="https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer/">MindStudio</a>.</sub></p>
